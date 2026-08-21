@@ -28,7 +28,7 @@ export default function App() {
   };
 
   const connectWebSocket = () => {
-    const ws = new WebSocket('ws://localhost:5000');
+    const ws = new WebSocket('https://voice-screener-backend.onrender.com');
     socketRef.current = ws;
 
     ws.onopen = () => {
